@@ -18,7 +18,7 @@ Key facts:
 - [Portfolio](https://me.tonywu.top/): About, experience, projects, open-source contributions, skills
 - [GitHub: TonyWu2333](https://github.com/TonyWu2333): Code and contributions
 - [LinkedIn](https://www.linkedin.com/in/tianzhuo-wu-ab4928416/): Professional profile
-- [Blog (Chinese)](https://www.tonywu.top/): Personal technical blog
+- [Blog (Chinese)](https://tonywu.top/): Personal technical blog
 
 ## Projects
 
